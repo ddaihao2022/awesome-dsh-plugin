@@ -1,0 +1,7 @@
+url: https://github.com/ddaihao2022/dsh-opencode-go-accounts
+name: ddaihao2022/dsh-opencode-go-accounts
+category: usage
+description:
+  en: Manages multiple OpenCode Go accounts in a left-sidebar panel, switches the active DSH credential for the next request, tracks monthly, weekly and 5-hour quota with explicit failure states, and imports or exports encrypted or confirmed plaintext backups.
+  zh: 在左侧栏管理多个 OpenCode Go 套餐账号，一键切换 DSH 下一轮请求使用的凭证，查看月度、每周与 5 小时额度及失败状态，并支持加密备份或确认后的明文导入导出。
+icon: https://raw.githubusercontent.com/ddaihao2022/dsh-opencode-go-accounts/main/assets/icon-180.png
